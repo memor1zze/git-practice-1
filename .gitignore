@@ -1,0 +1,13 @@
+# Ignore local configuration (this file itself is force-added for review)
+.gitignore
+*.tmp
+*.log
+*.bak
+*.swp
+.env
+/cache/
+/build/
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
